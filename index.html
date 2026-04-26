@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blade & Co Barbershop | Johannesburg</title>
+    <meta
+      name="description"
+      content="Blade & Co is a modern Johannesburg barbershop for clean fades, beard trims, and premium grooming."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              charcoal: "#0f1115",
+              gold: "#c7a86f",
+              smoke: "#d1d5db"
+            }
+          }
+        }
+      };
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-charcoal text-white antialiased">
+    <header class="sticky top-0 z-50 border-b border-white/10 bg-black/60 backdrop-blur-lg">
+      <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 md:px-6">
+        <a href="#home" class="text-lg font-bold tracking-[0.2em]">BLADE & CO</a>
+        <button id="menuButton" class="rounded-lg border border-white/15 p-2 md:hidden" aria-label="Open menu">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+        <ul class="hidden items-center gap-6 text-sm md:flex">
+          <li><a class="text-smoke hover:text-white" href="#services">Services</a></li>
+          <li><a class="text-smoke hover:text-white" href="#about">About</a></li>
+          <li><a class="text-smoke hover:text-white" href="#contact">Contact</a></li>
+          <li><a class="rounded-full bg-gold px-4 py-2 text-black" href="#booking">Book Now</a></li>
+        </ul>
+      </nav>
+      <div id="mobileMenu" class="hidden border-t border-white/10 px-4 py-3 md:hidden">
+        <a class="block py-2 text-smoke" href="#services">Services</a>
+        <a class="block py-2 text-smoke" href="#about">About</a>
+        <a class="block py-2 text-smoke" href="#contact">Contact</a>
+        <a class="mt-1 inline-block rounded-full bg-gold px-4 py-2 text-black" href="#booking">Book Now</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="relative">
+        <img
+          src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1400&q=80"
+          alt="Barber cutting hair in modern barbershop"
+          class="h-[80vh] w-full object-cover opacity-40"
+        />
+        <div class="absolute inset-0 bg-linear-to-t from-charcoal via-charcoal/70 to-charcoal/40"></div>
+        <div class="absolute inset-0 mx-auto flex max-w-6xl items-center px-4 md:px-6">
+          <div class="fade-in max-w-2xl">
+            <p class="mb-4 text-xs uppercase tracking-[0.2em] text-smoke">Johannesburg • Since 2014</p>
+            <h1 class="text-4xl font-bold leading-tight md:text-6xl">Fresh Cuts. Clean Finish.</h1>
+            <p class="mt-4 text-base text-smoke md:text-lg">
+              Precision fades, beard styling, and sharp grooming for men who want to look their best every week.
+            </p>
+            <div class="mt-7 flex flex-wrap gap-3">
+              <a href="#booking" class="rounded-full bg-gold px-6 py-3 text-sm font-semibold text-black">Book Now</a>
+              <a href="#contact" class="rounded-full border border-white/25 px-6 py-3 text-sm font-semibold">Contact Us</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="mx-auto max-w-6xl px-4 py-16 md:px-6">
+        <div class="fade-in text-center">
+          <h2 class="text-3xl font-semibold md:text-4xl">Our Services</h2>
+          <p class="mt-3 text-smoke">Quality grooming with fair local pricing.</p>
+        </div>
+        <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+          <article class="fade-in card rounded-2xl p-5">
+            <h3 class="text-xl font-semibold">Classic Haircut</h3>
+            <p class="mt-2 text-sm text-smoke">Clean sides, tailored top, finished with precision.</p>
+            <p class="mt-4 text-gold">R120</p>
+          </article>
+          <article class="fade-in card rounded-2xl p-5">
+            <h3 class="text-xl font-semibold">Skin Fade</h3>
+            <p class="mt-2 text-sm text-smoke">Crisp fade blend with shape-up and finish.</p>
+            <p class="mt-4 text-gold">R160</p>
+          </article>
+          <article class="fade-in card rounded-2xl p-5">
+            <h3 class="text-xl font-semibold">Beard Trim</h3>
+            <p class="mt-2 text-sm text-smoke">Defined beard lines and neat styling.</p>
+            <p class="mt-4 text-gold">R90</p>
+          </article>
+          <article class="fade-in card rounded-2xl p-5">
+            <h3 class="text-xl font-semibold">Cut + Beard Combo</h3>
+            <p class="mt-2 text-sm text-smoke">Full refresh for a polished look.</p>
+            <p class="mt-4 text-gold">R210</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="mx-auto max-w-6xl px-4 py-12 md:px-6">
+        <div class="fade-in grid gap-8 rounded-3xl border border-white/10 bg-white/5 p-8 md:grid-cols-2">
+          <div>
+            <h2 class="text-3xl font-semibold">Your local barber team you can trust</h2>
+            <p class="mt-4 text-smoke">
+              Blade & Co is a friendly Johannesburg barbershop built on skill, respect, and consistency. For over 10 years, we have helped students, professionals, and business owners look sharp and feel confident.
+            </p>
+            <p class="mt-3 text-smoke">
+              We listen first, cut with care, and make sure every client leaves satisfied. That is why customers keep coming back.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-4 text-center">
+            <div class="rounded-2xl border border-white/10 bg-black/30 p-5">
+              <p class="text-3xl font-bold text-gold">10+</p>
+              <p class="mt-2 text-sm text-smoke">Years Experience</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-black/30 p-5">
+              <p class="text-3xl font-bold text-gold">4.9★</p>
+              <p class="mt-2 text-sm text-smoke">Google Rating</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-black/30 p-5">
+              <p class="text-3xl font-bold text-gold">2k+</p>
+              <p class="mt-2 text-sm text-smoke">Happy Clients</p>
+            </div>
+            <div class="rounded-2xl border border-white/10 bg-black/30 p-5">
+              <p class="text-3xl font-bold text-gold">7 Days</p>
+              <p class="mt-2 text-sm text-smoke">Open Weekly</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="booking" class="mx-auto max-w-6xl px-4 py-12 md:px-6">
+        <div class="fade-in rounded-3xl border border-gold/40 bg-gold/10 p-8">
+          <h2 class="text-3xl font-semibold">Book your next cut</h2>
+          <p class="mt-3 text-smoke">Quick booking. Friendly team. No stress.</p>
+          <form class="mt-6 grid gap-4 md:grid-cols-3">
+            <input type="text" placeholder="Your name" class="rounded-xl border border-white/20 bg-black/30 px-4 py-3 text-sm outline-none focus:border-gold" />
+            <input type="date" class="rounded-xl border border-white/20 bg-black/30 px-4 py-3 text-sm outline-none focus:border-gold" />
+            <select class="rounded-xl border border-white/20 bg-black/30 px-4 py-3 text-sm outline-none focus:border-gold">
+              <option>Choose service</option>
+              <option>Classic Haircut</option>
+              <option>Skin Fade</option>
+              <option>Beard Trim</option>
+              <option>Cut + Beard Combo</option>
+            </select>
+            <button type="submit" class="rounded-full bg-gold px-6 py-3 text-sm font-semibold text-black md:col-span-3 md:w-fit">Confirm Booking</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="contact" class="mx-auto max-w-6xl px-4 py-12 md:px-6">
+        <div class="grid gap-8 md:grid-cols-2">
+          <div class="fade-in">
+            <h2 class="text-3xl font-semibold">Contact Us</h2>
+            <p class="mt-3 text-smoke">Call, WhatsApp, or send a message and we will help you book quickly.</p>
+            <div class="mt-6 space-y-3 text-sm">
+              <p>Phone: <a class="text-gold" href="tel:+27115551234">+27 11 555 1234</a></p>
+              <p>WhatsApp: <a class="text-gold" href="https://wa.me/27115551234">Chat on WhatsApp</a></p>
+              <p>Location: 24 Main Road, Braamfontein, Johannesburg</p>
+            </div>
+          </div>
+          <form class="fade-in card rounded-2xl p-6">
+            <h3 class="text-xl font-semibold">Send us a message</h3>
+            <div class="mt-4 space-y-3">
+              <input type="text" placeholder="Your name" class="w-full rounded-xl border border-white/20 bg-black/30 px-4 py-3 text-sm outline-none focus:border-gold" />
+              <input type="tel" placeholder="Phone number" class="w-full rounded-xl border border-white/20 bg-black/30 px-4 py-3 text-sm outline-none focus:border-gold" />
+              <textarea rows="4" placeholder="Your message" class="w-full rounded-xl border border-white/20 bg-black/30 px-4 py-3 text-sm outline-none focus:border-gold"></textarea>
+            </div>
+            <button class="mt-4 rounded-full bg-gold px-6 py-3 text-sm font-semibold text-black">Send Message</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-6xl px-4 pb-20 pt-6 md:px-6">
+        <div class="fade-in rounded-3xl border border-white/10 bg-white/5 p-8 text-center">
+          <h2 class="text-3xl font-semibold">Walk in fresh. Walk out sharper.</h2>
+          <p class="mx-auto mt-3 max-w-2xl text-smoke">Book your appointment today and experience one of Johannesburg's most trusted local barbershops.</p>
+          <div class="mt-6 flex flex-wrap justify-center gap-3">
+            <a href="#booking" class="rounded-full bg-gold px-6 py-3 text-sm font-semibold text-black">Book Now</a>
+            <a href="https://wa.me/27115551234" class="rounded-full border border-white/30 px-6 py-3 text-sm font-semibold">WhatsApp Us</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 py-7">
+      <div class="mx-auto flex max-w-6xl flex-col gap-2 px-4 text-sm text-smoke md:flex-row md:items-center md:justify-between md:px-6">
+        <p>© <span id="year"></span> Blade & Co Barbershop • Johannesburg</p>
+        <a href="#home" class="hover:text-white">Back to top</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
